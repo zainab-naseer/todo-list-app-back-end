@@ -2,6 +2,7 @@
 
 Backend service for the To-Do List App.  
 Provides REST CRUD endpoints for tasks: create, read, update, delete, and mark complete.
+Run the Mysql Sever on your machine
 
 Built with:
 - Node.js / Express
@@ -17,10 +18,13 @@ git clone `https://github.com/zainab-naseer/todo-list-app-back-end`
 `cd todo-list-app-backend`
 `npm install`
 
-2. Create .env in project root
+2. Create .env in project root Create a .env file in your project root with your own MySQL username & password:
 
 `PORT=4000`
 `DATABASE_URL="mysql://root:password@localhost:3306/todo_app"`
+
+Replace <username> and <password> with your actual MySQL credentials.
+Example (If password has any special characters it must be URL-encoded):
 
 Note: If the database todo_app doesn't exist yet, create it manually:
 
